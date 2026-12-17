@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vjenčanje — Fotografski portfolio</title>
+<meta name="description" content="Odabrani trenuci s vjenčanja — emocije, detalji i priče zabilježene objektivom.">
+<style>
+  :root {
+    --bg: #faf9f7;
+    --ink: #1a1a18;
+    --muted: #6b6b64;
+    --line: #e2e0db;
+    --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  *,
+  *::before,
+  *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  img { display: block; max-width: 100%; height: auto; background: #eeece8; }
+
+  a { color: inherit; }
+
+  .skip {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    z-index: 10;
+    background: var(--ink);
+    color: var(--bg);
+    padding: .6rem 1rem;
+  }
+  .skip:focus { left: 1rem; top: 1rem; }
+
+  .wrap {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding-inline: clamp(1.25rem, 5vw, 3rem);
+  }
+
+  .site-header {
+    padding-block: clamp(3rem, 8vw, 6rem) clamp(1.5rem, 3vw, 2.5rem);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .eyebrow {
+    margin: 0 0 1rem;
+    font-size: .75rem;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .site-header h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(2.5rem, 7vw, 5.25rem);
+    line-height: 1.02;
+    letter-spacing: -.015em;
+  }
+
+  .lede {
+    max-width: 38ch;
+    margin: 1.5rem 0 0;
+    font-size: clamp(1rem, 1.6vw, 1.15rem);
+    color: var(--muted);
+  }
+
+  .nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1.75rem;
+    margin-top: clamp(2rem, 4vw, 3rem);
+    padding-top: clamp(1.25rem, 2.5vw, 2rem);
+    border-top: 1px solid var(--line);
+  }
+
+  .nav a {
+    font-size: .8rem;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--muted);
+    transition: color .2s ease;
+  }
+  .nav a:hover,
+  .nav a:focus-visible { color: var(--ink); }
+
+  .collection {
+    padding-block: clamp(3rem, 7vw, 6rem);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .collection-head {
+    display: flex;
+    align-items: baseline;
+    gap: 1.25rem;
+    margin-bottom: clamp(1.75rem, 4vw, 3rem);
+  }
+
+  .num {
+    flex: none;
+    font-family: var(--serif);
+    font-size: .95rem;
+    letter-spacing: .1em;
+    color: var(--muted);
+  }
+
+  .collection h2 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(2rem, 4.5vw, 3.5rem);
+    line-height: 1.05;
+    letter-spacing: -.01em;
+  }
+
+  .collection-head p {
+    margin: .35rem 0 0;
+    font-size: .95rem;
+    color: var(--muted);
+  }
+
+  .gallery {
+    column-count: 3;
+    column-gap: 1.25rem;
+  }
+
+  .gallery figure {
+    break-inside: avoid;
+    margin: 0 0 1.25rem;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: auto;
+  }
+
+  .site-footer {
+    padding-block: clamp(2.5rem, 5vw, 4rem);
+  }
+
+  .site-footer .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    font-size: .85rem;
+    color: var(--muted);
+  }
+
+  .site-footer a { text-decoration: none; }
+  .site-footer a:hover,
+  .site-footer a:focus-visible { color: var(--ink); text-decoration: underline; }
+  .site-footer p { margin: 0; }
+  .contact-links { display: flex; flex-wrap: wrap; gap: .35rem .75rem; align-items: center; }
+  .sep { color: var(--line); }
+
+  @media (max-width: 1000px) {
+    .gallery { column-count: 2; }
+  }
+
+  @media (max-width: 600px) {
+    .gallery { column-count: 1; }
+    .collection-head { gap: .85rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .nav a { transition: none; }
+  }
+</style>
+</head>
+<body>
+  <a class="skip" href="#main">Preskoči na sadržaj</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Fotografija</p>
+      <h1>Vjenčanja</h1>
+      <p class="lede">Odabrani trenuci s vjenčanja — emocije, detalji i priče zabilježene objektivom.</p>
+      <nav class="nav" aria-label="Navigacija">
+        <a href="#vjencanja">Galerija</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="collection" id="vjencanja" aria-labelledby="vjencanja-title">
+      <div class="wrap">
+        <div class="collection-head">
+          <span class="num" aria-hidden="true">01</span>
+          <div>
+            <h2 id="vjencanja-title">Vjenčanja</h2>
+            <p>Emotivni trenuci, osmijesi i detalji koji ostaju.</p>
+          </div>
+        </div>
+        <div class="gallery">
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06554-800.webp 800w, assets/vjencanje/DSC06554-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06554-1600.jpg" alt="Vjenčanje — fotografija 1" width="1600" height="1600" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06569-800.webp 800w, assets/vjencanje/DSC06569-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06569-1600.jpg" alt="Vjenčanje — fotografija 2" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06597-800.webp 800w, assets/vjencanje/DSC06597-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06597-1600.jpg" alt="Vjenčanje — fotografija 3" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06660-800.webp 800w, assets/vjencanje/DSC06660-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06660-1600.jpg" alt="Vjenčanje — fotografija 4" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06671-800.webp 800w, assets/vjencanje/DSC06671-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06671-1600.jpg" alt="Vjenčanje — fotografija 5" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06695-800.webp 800w, assets/vjencanje/DSC06695-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06695-1600.jpg" alt="Vjenčanje — fotografija 6" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06723-800.webp 800w, assets/vjencanje/DSC06723-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06723-1600.jpg" alt="Vjenčanje — fotografija 7" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06725-800.webp 800w, assets/vjencanje/DSC06725-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06725-1600.jpg" alt="Vjenčanje — fotografija 8" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06782-800.webp 800w, assets/vjencanje/DSC06782-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06782-1600.jpg" alt="Vjenčanje — fotografija 9" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06811-800.webp 800w, assets/vjencanje/DSC06811-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06811-1600.jpg" alt="Vjenčanje — fotografija 10" width="1600" height="1600" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06826-800.webp 800w, assets/vjencanje/DSC06826-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06826-1600.jpg" alt="Vjenčanje — fotografija 11" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06827-800.webp 800w, assets/vjencanje/DSC06827-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06827-1600.jpg" alt="Vjenčanje — fotografija 12" width="1600" height="1600" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06853-800.webp 800w, assets/vjencanje/DSC06853-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06853-1600.jpg" alt="Vjenčanje — fotografija 13" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06885-800.webp 800w, assets/vjencanje/DSC06885-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06885-1600.jpg" alt="Vjenčanje — fotografija 14" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06925-800.webp 800w, assets/vjencanje/DSC06925-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06925-1600.jpg" alt="Vjenčanje — fotografija 15" width="1600" height="1600" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06945-800.webp 800w, assets/vjencanje/DSC06945-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06945-1600.jpg" alt="Vjenčanje — fotografija 16" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC06956-800.webp 800w, assets/vjencanje/DSC06956-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC06956-1600.jpg" alt="Vjenčanje — fotografija 17" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07033-800.webp 800w, assets/vjencanje/DSC07033-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07033-1600.jpg" alt="Vjenčanje — fotografija 18" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07167-800.webp 800w, assets/vjencanje/DSC07167-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07167-1600.jpg" alt="Vjenčanje — fotografija 19" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07191-800.webp 800w, assets/vjencanje/DSC07191-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07191-1600.jpg" alt="Vjenčanje — fotografija 20" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07194-800.webp 800w, assets/vjencanje/DSC07194-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07194-1600.jpg" alt="Vjenčanje — fotografija 21" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07222-800.webp 800w, assets/vjencanje/DSC07222-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07222-1600.jpg" alt="Vjenčanje — fotografija 22" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07240-800.webp 800w, assets/vjencanje/DSC07240-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07240-1600.jpg" alt="Vjenčanje — fotografija 23" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07250-800.webp 800w, assets/vjencanje/DSC07250-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07250-1600.jpg" alt="Vjenčanje — fotografija 24" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07409-800.webp 800w, assets/vjencanje/DSC07409-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07409-1600.jpg" alt="Vjenčanje — fotografija 25" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07532-800.webp 800w, assets/vjencanje/DSC07532-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07532-1600.jpg" alt="Vjenčanje — fotografija 26" width="1600" height="1600" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07535-800.webp 800w, assets/vjencanje/DSC07535-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07535-1600.jpg" alt="Vjenčanje — fotografija 27" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07601-800.webp 800w, assets/vjencanje/DSC07601-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07601-1600.jpg" alt="Vjenčanje — fotografija 28" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07629-800.webp 800w, assets/vjencanje/DSC07629-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07629-1600.jpg" alt="Vjenčanje — fotografija 29" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07642-800.webp 800w, assets/vjencanje/DSC07642-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07642-1600.jpg" alt="Vjenčanje — fotografija 30" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC07995-800.webp 800w, assets/vjencanje/DSC07995-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC07995-1600.jpg" alt="Vjenčanje — fotografija 31" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC08014-800.webp 800w, assets/vjencanje/DSC08014-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC08014-1600.jpg" alt="Vjenčanje — fotografija 32" width="1600" height="1600" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC08016-800.webp 800w, assets/vjencanje/DSC08016-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC08016-1600.jpg" alt="Vjenčanje — fotografija 33" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC08022-800.webp 800w, assets/vjencanje/DSC08022-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC08022-1600.jpg" alt="Vjenčanje — fotografija 34" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC08030-800.webp 800w, assets/vjencanje/DSC08030-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC08030-1600.jpg" alt="Vjenčanje — fotografija 35" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC08113-800.webp 800w, assets/vjencanje/DSC08113-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC08113-1600.jpg" alt="Vjenčanje — fotografija 36" width="1600" height="2656" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC08156-800.webp 800w, assets/vjencanje/DSC08156-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC08156-1600.jpg" alt="Vjenčanje — fotografija 37" width="1600" height="2400" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC08193-800.webp 800w, assets/vjencanje/DSC08193-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC08193-1600.jpg" alt="Vjenčanje — fotografija 38" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <figure>
+            <picture>
+              <source type="image/webp" srcset="assets/vjencanje/DSC08227-800.webp 800w, assets/vjencanje/DSC08227-1600.webp 1600w" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw">
+              <img src="assets/vjencanje/DSC08227-1600.jpg" alt="Vjenčanje — fotografija 39" width="1600" height="2000" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="kontakt">
+    <div class="wrap">
+      <p>&copy; 2026 Luka Hanžek. Sva prava pridržana.</p>
+      <p class="contact-links">
+        <a href="mailto:luka.hanzek2@gmail.com">luka.hanzek2@gmail.com</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="tel:+385997226133">099 722 6133</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

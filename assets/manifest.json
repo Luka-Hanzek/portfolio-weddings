@@ -1,0 +1,787 @@
+[
+  {
+    "name": "vjencanje",
+    "images": [
+      {
+        "name": "DSC06554",
+        "original": {
+          "width": 4000,
+          "height": 4000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06554-800.webp",
+            "width": 800,
+            "height": 800
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06554-1600.webp",
+            "width": 1600,
+            "height": 1600
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06554-1600.jpg"
+      },
+      {
+        "name": "DSC06569",
+        "original": {
+          "width": 3379,
+          "height": 4224
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06569-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06569-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06569-1600.jpg"
+      },
+      {
+        "name": "DSC06597",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06597-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06597-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06597-1600.jpg"
+      },
+      {
+        "name": "DSC06660",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06660-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06660-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06660-1600.jpg"
+      },
+      {
+        "name": "DSC06671",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06671-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06671-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06671-1600.jpg"
+      },
+      {
+        "name": "DSC06695",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06695-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06695-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06695-1600.jpg"
+      },
+      {
+        "name": "DSC06723",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06723-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06723-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06723-1600.jpg"
+      },
+      {
+        "name": "DSC06725",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06725-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06725-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06725-1600.jpg"
+      },
+      {
+        "name": "DSC06782",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06782-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06782-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06782-1600.jpg"
+      },
+      {
+        "name": "DSC06811",
+        "original": {
+          "width": 3217,
+          "height": 3217
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06811-800.webp",
+            "width": 800,
+            "height": 800
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06811-1600.webp",
+            "width": 1600,
+            "height": 1600
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06811-1600.jpg"
+      },
+      {
+        "name": "DSC06826",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06826-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06826-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06826-1600.jpg"
+      },
+      {
+        "name": "DSC06827",
+        "original": {
+          "width": 3409,
+          "height": 3409
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06827-800.webp",
+            "width": 800,
+            "height": 800
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06827-1600.webp",
+            "width": 1600,
+            "height": 1600
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06827-1600.jpg"
+      },
+      {
+        "name": "DSC06853",
+        "original": {
+          "width": 3277,
+          "height": 4096
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06853-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06853-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06853-1600.jpg"
+      },
+      {
+        "name": "DSC06885",
+        "original": {
+          "width": 4000,
+          "height": 5000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06885-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06885-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06885-1600.jpg"
+      },
+      {
+        "name": "DSC06925",
+        "original": {
+          "width": 3080,
+          "height": 3080
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06925-800.webp",
+            "width": 800,
+            "height": 800
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06925-1600.webp",
+            "width": 1600,
+            "height": 1600
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06925-1600.jpg"
+      },
+      {
+        "name": "DSC06945",
+        "original": {
+          "width": 3931,
+          "height": 5897
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06945-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06945-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06945-1600.jpg"
+      },
+      {
+        "name": "DSC06956",
+        "original": {
+          "width": 4000,
+          "height": 5000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC06956-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC06956-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC06956-1600.jpg"
+      },
+      {
+        "name": "DSC07033",
+        "original": {
+          "width": 3628,
+          "height": 4535
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07033-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07033-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07033-1600.jpg"
+      },
+      {
+        "name": "DSC07167",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07167-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07167-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07167-1600.jpg"
+      },
+      {
+        "name": "DSC07191",
+        "original": {
+          "width": 4000,
+          "height": 5000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07191-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07191-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07191-1600.jpg"
+      },
+      {
+        "name": "DSC07194",
+        "original": {
+          "width": 4000,
+          "height": 5000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07194-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07194-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07194-1600.jpg"
+      },
+      {
+        "name": "DSC07222",
+        "original": {
+          "width": 4000,
+          "height": 5000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07222-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07222-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07222-1600.jpg"
+      },
+      {
+        "name": "DSC07240",
+        "original": {
+          "width": 4000,
+          "height": 5000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07240-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07240-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07240-1600.jpg"
+      },
+      {
+        "name": "DSC07250",
+        "original": {
+          "width": 4000,
+          "height": 5000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07250-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07250-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07250-1600.jpg"
+      },
+      {
+        "name": "DSC07409",
+        "original": {
+          "width": 3453,
+          "height": 5179
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07409-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07409-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07409-1600.jpg"
+      },
+      {
+        "name": "DSC07532",
+        "original": {
+          "width": 4000,
+          "height": 4000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07532-800.webp",
+            "width": 800,
+            "height": 800
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07532-1600.webp",
+            "width": 1600,
+            "height": 1600
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07532-1600.jpg"
+      },
+      {
+        "name": "DSC07535",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07535-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07535-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07535-1600.jpg"
+      },
+      {
+        "name": "DSC07601",
+        "original": {
+          "width": 3513,
+          "height": 5269
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07601-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07601-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07601-1600.jpg"
+      },
+      {
+        "name": "DSC07629",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07629-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07629-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07629-1600.jpg"
+      },
+      {
+        "name": "DSC07642",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07642-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07642-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07642-1600.jpg"
+      },
+      {
+        "name": "DSC07995",
+        "original": {
+          "width": 3770,
+          "height": 5656
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC07995-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC07995-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC07995-1600.jpg"
+      },
+      {
+        "name": "DSC08014",
+        "original": {
+          "width": 4000,
+          "height": 4000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC08014-800.webp",
+            "width": 800,
+            "height": 800
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC08014-1600.webp",
+            "width": 1600,
+            "height": 1600
+          }
+        },
+        "fallback": "assets/vjencanje/DSC08014-1600.jpg"
+      },
+      {
+        "name": "DSC08016",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC08016-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC08016-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC08016-1600.jpg"
+      },
+      {
+        "name": "DSC08022",
+        "original": {
+          "width": 4000,
+          "height": 5000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC08022-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC08022-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC08022-1600.jpg"
+      },
+      {
+        "name": "DSC08030",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC08030-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC08030-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC08030-1600.jpg"
+      },
+      {
+        "name": "DSC08113",
+        "original": {
+          "width": 3331,
+          "height": 5530
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC08113-800.webp",
+            "width": 800,
+            "height": 1328
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC08113-1600.webp",
+            "width": 1600,
+            "height": 2656
+          }
+        },
+        "fallback": "assets/vjencanje/DSC08113-1600.jpg"
+      },
+      {
+        "name": "DSC08156",
+        "original": {
+          "width": 4000,
+          "height": 6000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC08156-800.webp",
+            "width": 800,
+            "height": 1200
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC08156-1600.webp",
+            "width": 1600,
+            "height": 2400
+          }
+        },
+        "fallback": "assets/vjencanje/DSC08156-1600.jpg"
+      },
+      {
+        "name": "DSC08193",
+        "original": {
+          "width": 3443,
+          "height": 4304
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC08193-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC08193-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC08193-1600.jpg"
+      },
+      {
+        "name": "DSC08227",
+        "original": {
+          "width": 4000,
+          "height": 5000
+        },
+        "variants": {
+          "800": {
+            "webp": "assets/vjencanje/DSC08227-800.webp",
+            "width": 800,
+            "height": 1000
+          },
+          "1600": {
+            "webp": "assets/vjencanje/DSC08227-1600.webp",
+            "width": 1600,
+            "height": 2000
+          }
+        },
+        "fallback": "assets/vjencanje/DSC08227-1600.jpg"
+      }
+    ]
+  }
+]
